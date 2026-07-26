@@ -74,7 +74,7 @@ class Site(BaseModel):
 
 class AssemblyLibrary(BaseModel):
     assemblyHandle: int = attr()
-    assembly: list[Assembly] = element(tag="Assembly")
+    assembly: list[Assembly] = element(tag="Assembly", default_factory=list)
 
 
 class Assembly(BaseModel):
